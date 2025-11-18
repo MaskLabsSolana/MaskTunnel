@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Mask Tunnel</title>
+    <link rel="stylesheet" href="popup.css" />
+  </head>
+  <body>
+    <div class="mt-shell">
+      <div class="mt-noise"></div>
+      <div class="mt-glow"></div>
+
+      <header class="mt-hero">
+        <div class="mt-brand-lockup">
+          <img src="logo.png" alt="Mask Labs logo" class="mt-logo" />
+          <div>
+            <p class="mt-eyebrow">Mask Labs Secure Network</p>
+            <h1>Mask Tunnel — Browser Privacy Layer for the Modern Web</h1>
+          </div>
+        </div>
+        <p class="mt-tagline">
+          Mask Tunnel is a lightweight privacy shield built directly into your browser.
+          No apps. No installations. No system-level changes. Just one tap and every website you visit
+          is routed through a secure, anonymized proxy path powered by Mask Labs.
+        </p>
+        <div class="mt-meta-line">
+          <span>No apps</span>
+          <span>No installs</span>
+          <span>Powered by Mask Labs</span>
+        </div>
+      </header>
+
+      <main class="mt-stack">
+        <section class="mt-card mt-primary">
+          <div class="mt-status-row">
+            <div>
+              <span class="mt-status-label">Status</span>
+              <p class="mt-status-copy">Browser shield</p>
+            </div>
+            <span id="statusBadge" class="mt-badge mt-badge-off">Disconnected</span>
+          </div>
+
+          <p class="mt-instruction">
+            Just one tap and every website you visit is routed through a secure, anonymized proxy path powered by Mask Labs.
+          </p>
+
+          <button id="toggleButton" class="mt-shield-button mt-off" type="button">
+            <span class="mt-shield-ring">
+              <span class="mt-shield-ring-core"></span>
+            </span>
+            <span class="mt-shield-details">
+              <span class="mt-shield-label">Mask Shield</span>
+              <span class="mt-toggle-text">Tap to connect</span>
+            </span>
+            <span class="mt-switch-knob">
+              <span class="mt-switch-dot"></span>
+            </span>
+          </button>
+
+          <div class="mt-switch-grid">
+            <button class="mt-pill-toggle is-active" type="button" data-pill-toggle aria-pressed="true">
+              <span>Stealth cloak</span>
+              <span class="mt-pill-status">ON</span>
+            </button>
+            <button class="mt-pill-toggle" type="button" data-pill-toggle aria-pressed="false">
+              <span>Tracker scrubbing</span>
+              <span class="mt-pill-status">OFF</span>
+            </button>
+            <button class="mt-pill-toggle is-active" type="button" data-pill-toggle aria-pressed="true">
+              <span>Tab hardening</span>
+              <span class="mt-pill-status">ON</span>
+            </button>
+          </div>
+
+          <p id="infoMessage" class="mt-info-message" role="status" aria-live="polite"></p>
+        </section>
+
+        <section class="mt-card mt-route-card">
+          <div class="mt-route-header">
+            <div class="mt-flag-chip" aria-hidden="true">
+              <svg viewBox="0 0 60 40" class="mt-flag-icon">
+                <rect width="60" height="40" fill="#b22234"></rect>
+                <rect y="4" width="60" height="4" fill="#fff"></rect>
+                <rect y="8" width="60" height="4" fill="#b22234"></rect>
+                <rect y="12" width="60" height="4" fill="#fff"></rect>
+                <rect y="16" width="60" height="4" fill="#b22234"></rect>
+                <rect y="20" width="60" height="4" fill="#fff"></rect>
+                <rect y="24" width="60" height="4" fill="#b22234"></rect>
+                <rect y="28" width="60" height="4" fill="#fff"></rect>
+                <rect y="32" width="60" height="4" fill="#b22234"></rect>
+                <rect width="24" height="20" fill="#3c3b6e"></rect>
+                <g fill="#fff">
+                  <circle cx="4" cy="4" r="1.4"></circle>
+                  <circle cx="8" cy="4" r="1.4"></circle>
+                  <circle cx="12" cy="4" r="1.4"></circle>
+                  <circle cx="16" cy="4" r="1.4"></circle>
+                  <circle cx="20" cy="4" r="1.4"></circle>
+                  <circle cx="6" cy="8" r="1.4"></circle>
+                  <circle cx="10" cy="8" r="1.4"></circle>
+                  <circle cx="14" cy="8" r="1.4"></circle>
+                  <circle cx="18" cy="8" r="1.4"></circle>
+                  <circle cx="22" cy="8" r="1.4"></circle>
+                  <circle cx="4" cy="12" r="1.4"></circle>
+                  <circle cx="8" cy="12" r="1.4"></circle>
+                  <circle cx="12" cy="12" r="1.4"></circle>
+                  <circle cx="16" cy="12" r="1.4"></circle>
+                  <circle cx="20" cy="12" r="1.4"></circle>
+                  <circle cx="6" cy="16" r="1.4"></circle>
+                  <circle cx="10" cy="16" r="1.4"></circle>
+                  <circle cx="14" cy="16" r="1.4"></circle>
+                  <circle cx="18" cy="16" r="1.4"></circle>
+                </g>
+              </svg>
+            </div>
+            <div>
+              <p class="mt-route-subhead">US secure proxy</p>
+              <h2>Mask Labs // United States</h2>
+            </div>
+          </div>
+          <p class="mt-route-copy">
+            Traffic currently flows through the U.S. proxy edge. This route keeps packets masked,
+            cloaked, and anonymized as they pass through the Mask Labs privacy layer.
+          </p>
+          <div class="mt-route-footer">
+            <span class="mt-chip mt-chip-idle">US proxy idle</span>
+            <span class="mt-coming">More countries coming soon</span>
+          </div>
+        </section>
+      </main>
+
+      <footer class="mt-footer">
+        <span>Mask Labs</span>
+        <span class="mt-dot"></span>
+        <span>Secrecy-grade privacy, on tap.</span>
+      </footer>
+    </div>
+
+    <script src="popup.js"></script>
+  </body>
+</html>
